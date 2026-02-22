@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Services - Reza Mousavi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div><strong>RZAMousavi</strong></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section id="services">
+    <h1>Services</h1>
+    <h2>Production Photography Support in Iran</h2>
+    <ul>
+        <li>Local production photography</li>
+        <li>Behind-the-scenes documentation</li>
+        <li>Location stills</li>
+        <li>Industrial & infrastructure coverage</li>
+        <li>On-site visual reporting</li>
+    </ul>
+
+    <h2>Industrial & Architectural Photography</h2>
+    <ul>
+        <li>Energy & petrochemical sites</li>
+        <li>Construction & infrastructure projects</li>
+        <li>Corporate visual documentation</li>
+        <li>Annual report imagery</li>
+        <li>Large-scale engineering environments</li>
+    </ul>
+
+    <h2>Documentary & Social Visual Projects</h2>
+    <ul>
+        <li>Long-term documentary storytelling</li>
+        <li>Social environments</li>
+        <li>Research-based visual series</li>
+    </ul>
+</section>
+
+<footer>
+    &copy; 2026 Reza Mousavi
+</footer>
+</body>
+</html>

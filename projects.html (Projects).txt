@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Projects - Reza Mousavi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div><strong>RZAMousavi</strong></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section id="projects">
+    <h1>Selected Projects</h1>
+
+    <h2>Industrial Silence</h2>
+    <p>A visual study of industrial environments where scale, structure and absence create a cinematic tension between man-made systems and silence.</p>
+    <img src="placeholder1.jpg" alt="Industrial Silence">
+
+    <h2>Working Bodies</h2>
+    <p>A documentary exploration of labor, gesture and physical presence within large-scale industrial spaces.</p>
+    <img src="placeholder2.jpg" alt="Working Bodies">
+</section>
+
+<footer>
+    &copy; 2026 Reza Mousavi
+</footer>
+</body>
+</html>

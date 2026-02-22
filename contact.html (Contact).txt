@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Reza Mousavi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div><strong>RZAMousavi</strong></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section id="contact">
+    <h1>Contact</h1>
+    <p>Email: <a href="mailto:mousavireza@[yourdomain].com">mousavireza@[yourdomain].com</a></p>
+    <p>Instagram: <a href="https://www.instagram.com/rzacinema" target="_blank">@rzacinema</a></p>
+    <p>Available for international commissions and production support in Iran.</p>
+</section>
+
+<footer>
+    &copy; 2026 Reza Mousavi
+</footer>
+</body>
+</html>

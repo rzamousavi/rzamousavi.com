@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reza Mousavi - Cinematic Photographer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div><strong>RZAMousavi</strong></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section id="home">
+    <h1>Reza Mousavi</h1>
+    <h2>Cinematic Production & Industrial Photographer</h2>
+    <p>Visual storytelling across industrial, architectural and social environments. Available for international productions, commissioned photography and documentary projects.</p>
+    <button onclick="window.location.href='contact.html'">Hire Me</button>
+</section>
+
+<footer>
+    &copy; 2026 Reza Mousavi
+</footer>
+</body>
+</html>

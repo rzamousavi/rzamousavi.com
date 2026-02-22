@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About - Reza Mousavi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div><strong>RZAMousavi</strong></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h1>About Me</h1>
+    <p>Reza Mousavi is a cinematic photographer and production specialist based in Iran, with over 15 years of experience across industrial, infrastructural and media environments.</p>
+    <p>His work bridges industry and cinema — combining visual precision, atmospheric storytelling and on-site production expertise. He collaborates with international teams, documentary filmmakers, and corporate clients seeking a reliable visual partner in Iran.</p>
+</section>
+
+<footer>
+    &copy; 2026 Reza Mousavi
+</footer>
+</body>
+</html>
